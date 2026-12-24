@@ -1,7 +1,4 @@
-<!-- ==================== THOR BANNER ==================== -->
-<p align="center">
-  <img src="https://wallpapercave.com/wp/wp4069349.jpg" alt="Thor Banner" width="100%" />
-</p>
+
 
 <!-- ==================== ANIMATED NAME & INTRO ==================== -->
 <p align="center">
