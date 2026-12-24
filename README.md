@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chourasiyamayank767-droid&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=chourasiyamayank767-droid&label=Profile%20Views&color=0e75b6&style=flat />
 </p>
 
 ---
